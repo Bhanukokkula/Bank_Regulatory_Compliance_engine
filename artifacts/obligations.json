@@ -1,0 +1,24 @@
+{
+  "obligations": [
+    {
+      "id": "OBL-1099.999-001",
+      "citation": {
+        "source": "31 CFR",
+        "section": "1099.999",
+        "subsection": null,
+        "char_start": 4,
+        "char_end": 29
+      },
+      "verbatim_text": "A bank must keep records.",
+      "actor": "the bank",
+      "modality": "mandatory",
+      "trigger": null,
+      "action": "keep records",
+      "deadline": null,
+      "obligation_type": "recordkeeping",
+      "normalized_statement": "The bank must keep records."
+    }
+  ],
+  "policy_mappings": [],
+  "gaps": []
+}
